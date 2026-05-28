@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "mbr-rag"
+version = "0.1.0"
+description = "MBR RAG Automation — LlamaParse + ChromaDB + Llama 3"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+# Tell pytest where to find tests
+testpaths = ["tests"]
+# Add project root to sys.path automatically
+pythonpath = ["."]
+# Show full diffs on assertion failures
+addopts = "-v --tb=short"
+# Asyncio mode (needed for async Ollama calls in future)
+asyncio_mode = "auto"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

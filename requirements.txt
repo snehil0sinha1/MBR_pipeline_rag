@@ -1,0 +1,25 @@
+# Core pipeline
+llama-parse>=0.4.0
+llama-index-core>=0.10.0
+llama-index-llms-openai-like>=0.1.0   # Coforge LLM (replaces ollama)
+llama-index-vector-stores-chroma>=0.1.0
+
+# OpenAI SDK (works with any OpenAI-compatible endpoint incl Coforge)
+openai>=1.0.0
+
+# Vector DB
+chromadb>=0.5.0
+
+# PPT read/write
+python-pptx>=0.6.23
+
+# Report generation
+python-docx>=1.1.0
+
+# Utilities
+pandas>=2.0.0
+numpy>=1.26.0
+rich>=13.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tenacity>=8.2.0
